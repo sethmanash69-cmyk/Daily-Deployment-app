@@ -1,0 +1,6 @@
+{
+  "name": "Duty Deploy",
+  "description": "Daily Duty Deployment roster manager for viewing shift assignments by date and uploading or replacing duty schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

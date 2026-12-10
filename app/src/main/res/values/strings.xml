@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Duty Deploy</string>
+    <string name="app_subtitle">Daily Duty Deployment</string>
+
+    <!-- Navigation -->
+    <string name="nav_board">Today Board</string>
+    <string name="nav_upload">Upload Roster</string>
+    <string name="nav_schedule">All Dates</string>
+
+    <!-- Auth -->
+    <string name="auth_headline">Daily Duty Deployment</string>
+    <string name="auth_subhead">Manage daily shift assignments, view today\'s active posts, and upload or replace date-wise duty rosters in seconds.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_feature_board">Live daily roster filtered by date &amp; shift</string>
+    <string name="auth_feature_upload">Bulk CSV/Sheet upload with date replacement</string>
+    <string name="auth_feature_sync">Cloud-synced &amp; private to your account</string>
+    <string name="sign_out">Sign out</string>
+    <string name="sign_out_confirm_title">Sign out of Duty Deploy?</string>
+    <string name="sign_out_confirm_body">Your rosters remain safely stored in the cloud. Sign back in anytime with Google.</string>
+
+    <!-- Duty Board -->
+    <string name="today_badge">TODAY</string>
+    <string name="jump_to_today">Today</string>
+    <string name="prev_day">Previous day</string>
+    <string name="next_day">Next day</string>
+    <string name="pick_date">Choose date</string>
+    <string name="share_roster">Share roster</string>
+    <string name="search_placeholder">Search name, duty, or location…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filter_all_shifts">All Shifts</string>
+    <string name="stat_deployed">Deployed</string>
+    <string name="stat_locations">Locations</string>
+    <string name="stat_shifts">Shifts</string>
+    <string name="add_duty">Add Duty</string>
+    <string name="edit_duty">Edit Duty</string>
+    <string name="delete_duty">Delete Duty</string>
+    <string name="empty_board_title">No deployment for this date</string>
+    <string name="empty_board_subtitle">Add a single duty assignment or upload a roster sheet to populate this date\'s deployment.</string>
+    <string name="empty_search_title">No matching personnel</string>
+    <string name="empty_search_subtitle">Try clearing your search query or switching the shift filter.</string>
+    <string name="action_upload_sheet">Upload Roster</string>
+    <string name="action_add_single">Add Entry</string>
+    <string name="delete_entry_title">Remove duty entry?</string>
+    <string name="delete_entry_message">Remove %1$s from %2$s on %3$s?</string>
+
+    <!-- Upload Roster -->
+    <string name="upload_title">Upload &amp; Replace Roster</string>
+    <string name="upload_subtitle">Paste CSV or spreadsheet rows (Date, Name, Duty, Location, Shift) or import a .csv file. Existing entries for uploaded dates are automatically replaced.</string>
+    <string name="upload_import_csv">Import CSV File</string>
+    <string name="upload_load_template">Insert Format Example</string>
+    <string name="upload_clear">Clear</string>
+    <string name="upload_input_label">Roster Data (Date, Name, Duty, Location, Shift)</string>
+    <string name="upload_input_hint">2026-12-10, Rajesh Kumar, Main Gate Check, Gate 1, Morning</string>
+    <string name="upload_replace_warning">Existing entries for matching dates will be replaced on upload.</string>
+    <string name="upload_cta">Upload &amp; Replace (%1$d rows)</string>
+    <string name="upload_cta_empty">Enter Rows to Upload</string>
+    <string name="upload_uploading">Uploading roster…</string>
+    <string name="upload_preview_title">Parsed Preview</string>
+    <string name="upload_skipped_title">Skipped lines (%1$d)</string>
+
+    <!-- Schedule / All Dates -->
+    <string name="schedule_title">Scheduled Dates</string>
+    <string name="schedule_subtitle">All dates with active duty rosters synced to your cloud workspace.</string>
+    <string name="schedule_empty_title">No rosters scheduled yet</string>
+    <string name="schedule_empty_subtitle">Upload a roster or add duty entries to see date summaries here.</string>
+    <string name="clear_date_title">Clear date roster?</string>
+    <string name="clear_date_message">Delete all %1$d duty entries scheduled for %2$s?</string>
+
+    <!-- Editor Sheet -->
+    <string name="editor_new_title">New Duty Deployment</string>
+    <string name="editor_edit_title">Edit Duty Deployment</string>
+    <string name="field_date">Date (YYYY-MM-DD)</string>
+    <string name="field_name">Personnel Name</string>
+    <string name="field_duty">Duty / Assignment</string>
+    <string name="field_location">Location / Post</string>
+    <string name="field_shift">Shift</string>
+    <string name="field_notes">Notes (Optional)</string>
+    <string name="action_save">Save Deployment</string>
+    <string name="action_update">Update Deployment</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="hero_banner_desc">Operations dispatch grid illustration</string>
+</resources>

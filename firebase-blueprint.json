@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "DeploymentEntry": {
+      "title": "DeploymentEntry",
+      "description": "A single personnel duty deployment record for a specific date, shift, and location.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the dispatcher who owns this deployment roster entry."
+        },
+        "date": {
+          "type": "string",
+          "description": "Deployment date in YYYY-MM-DD format."
+        },
+        "name": {
+          "type": "string",
+          "description": "Personnel full name or identifier (1 to 100 characters)."
+        },
+        "duty": {
+          "type": "string",
+          "description": "Assigned duty role or task (1 to 120 characters)."
+        },
+        "location": {
+          "type": "string",
+          "description": "Assigned post, gate, or location (1 to 120 characters)."
+        },
+        "shift": {
+          "type": "string",
+          "description": "Shift label such as Morning, Evening, Night, or Shift A (1 to 60 characters)."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional dispatch remarks (up to 300 characters; omitted when absent)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() upon creation; immutable."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() upon creation and every update."
+        }
+      },
+      "required": [
+        "userId",
+        "date",
+        "name",
+        "duty",
+        "location",
+        "shift",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/deployments/{deploymentId}": {
+      "schema": {
+        "$ref": "#/entities/DeploymentEntry"
+      },
+      "description": "Per-user daily duty deployment entries isolated by authenticated UID."
+    }
+  }
+}
