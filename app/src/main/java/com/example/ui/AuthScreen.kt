@@ -3,6 +3,7 @@ package com.example.ui
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -214,6 +215,31 @@ fun AuthScreen(
                     authError = message
                 }
             )
+
+            // GitHub Repository Footer Badge
+            Surface(
+                shape = MaterialTheme.shapes.small,
+                color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(MaterialTheme.shapes.small)
+                    .clickable {
+                        try {
+                            val intent = android.content.Intent(
+                                android.content.Intent.ACTION_VIEW,
+                                android.net.Uri.parse("https://github.com/sethmanash69-cmyk/Daily-Deployment-app")
+                            )
+                            context.startActivity(intent)
+                        } catch (_: Exception) {}
+                    }
+            ) {
+                Text(
+                    text = stringResource(R.string.github_repo_label),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.padding(vertical = 10.dp, horizontal = 12.dp)
+                )
+            }
 
             Spacer(modifier = Modifier.height(8.dp))
         }

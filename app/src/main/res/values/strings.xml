@@ -82,4 +82,5 @@
     <string name="action_delete">Delete</string>
     <string name="action_retry">Retry</string>
     <string name="hero_banner_desc">Operations dispatch grid illustration</string>
+    <string name="github_repo_label">GitHub: sethmanash69-cmyk/Daily-Deployment-app</string>
 </resources>
